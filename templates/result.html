@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Prediction Result</h1>
+
+    <div class="result {{ 'placed' if status == 'Placed' else 'not-placed' }}">
+        {{ prediction }}
+    </div>
+
+    <p class="confidence">Model confidence: {{ confidence }}%</p>
+
+    <div class="button-area">
+        <a href="/">
+            <button>Predict Another Student</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

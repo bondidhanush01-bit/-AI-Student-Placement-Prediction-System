@@ -1,0 +1,36 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===== Virtual Environments =====
+venv/
+env/
+.venv/
+ENV/
+
+# ===== Flask =====
+instance/
+.webassets-cache
+*.log
+
+# ===== Environment / Secrets =====
+.env
+.flaskenv
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Trained model artifacts =====
+# Uncomment these if you'd rather NOT commit the trained model/encoders
+# and instead have anyone who clones the repo run `python train_model.py`
+# themselves to regenerate them:
+# placement_model.pkl
+# label_encoders.pkl
